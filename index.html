@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EYEKONICs - Cultura & Tecnologia</title>
+
+<style>
+
+/* =========================
+   CORES DE MOÇAMBIQUE
+========================= */
+
+:root{
+    --verde:#009739;
+    --preto:#111111;
+    --amarelo:#FCE100;
+    --vermelho:#D21034;
+    --branco:#FFFFFF;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Times New Roman", serif;
+    background:
+    linear-gradient(
+        135deg,
+        var(--verde),
+        var(--preto),
+        var(--vermelho)
+    );
+
+    color:var(--branco);
+    line-height:1.8;
+}
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+header{
+    text-align:center;
+    padding:60px 20px;
+    background:rgba(0,0,0,0.45);
+    border-bottom:5px solid var(--amarelo);
+}
+
+/* =========================
+   TÍTULO EYEKONICS
+========================= */
+
+header h1{
+    font-size:4rem;
+    letter-spacing:5px;
+    margin-bottom:15px;
+    text-shadow:3px 3px 10px black;
+}
+
+.e{
+    color:#009739;
+}
+
+.y{
+    color:#111111;
+    text-shadow:1px 1px 3px white;
+}
+
+.e2{
+    color:#FCE100;
+}
+
+.k{
+    color:#FFFFFF;
+    text-shadow:2px 2px 5px black;
+}
+
+.o{
+    color:#D21034;
+}
+
+.n{
+    color:#009739;
+}
+
+.i{
+    color:#FCE100;
+}
+
+.c{
+    color:#FFFFFF;
+    text-shadow:2px 2px 5px black;
+}
+
+.s{
+    color:#D21034;
+}
+
+header p{
+    font-size:1.3rem;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo{
+    width:230px;
+    margin-top:25px;
+    border-radius:20px;
+    border:4px solid var(--amarelo);
+    box-shadow:0 0 25px rgba(0,0,0,0.6);
+}
+
+/* =========================
+   SEÇÕES
+========================= */
+
+section{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+    padding:40px;
+
+    background:rgba(255,255,255,0.08);
+
+    border-radius:20px;
+
+    border-left:8px solid var(--amarelo);
+
+    box-shadow:0 0 25px rgba(0,0,0,0.4);
+
+    backdrop-filter:blur(8px);
+}
+
+section h2{
+    color:var(--amarelo);
+    margin-bottom:20px;
+    font-size:2.2rem;
+    border-bottom:2px solid var(--amarelo);
+    padding-bottom:10px;
+}
+
+/* =========================
+   MEMBROS
+========================= */
+
+.membros{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(0,0,0,0.4);
+    padding:20px;
+    border-radius:20px;
+    transition:0.4s;
+    border:2px solid rgba(255,255,255,0.1);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    border-color:var(--amarelo);
+    box-shadow:0 0 20px rgba(252,225,0,0.4);
+}
+
+.imagem{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    border-radius:15px;
+    margin-bottom:15px;
+    border:3px solid var(--amarelo);
+}
+
+/* =========================
+   CORES DOS MEMBROS
+========================= */
+
+.amilton{
+    color:#009739;
+}
+
+.lino{
+    color:#111111;
+    text-shadow:1px 1px 3px white;
+}
+
+.mary{
+    color:#FCE100;
+}
+
+.wala{
+    color:#FFFFFF;
+    text-shadow:1px 1px 4px black;
+}
+
+.william{
+    color:#D21034;
+}
+
+/* =========================
+   ROBÔ
+========================= */
+
+.robo{
+    width:100%;
+    max-width:500px;
+    display:block;
+    margin:30px auto;
+    border-radius:20px;
+    border:4px solid var(--amarelo);
+    box-shadow:0 0 30px rgba(0,0,0,0.6);
+}
+
+/* =========================
+   LISTA
+========================= */
+
+ul{
+    padding-left:25px;
+    margin-top:20px;
+}
+
+li{
+    margin-bottom:15px;
+}
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:black;
+    border-top:5px solid var(--amarelo);
+    margin-top:50px;
+}
+
+footer p{
+    font-size:1rem;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>
+    <span class="e">E</span>
+    <span class="y">Y</span>
+    <span class="e2">E</span>
+    <span class="k">K</span>
+    <span class="o">O</span>
+    <span class="n">N</span>
+    <span class="i">I</span>
+    <span class="c">C</span>
+    <span class="s">S</span>
+</h1>
+
+<p>
+Tecnologia • Cultura • Visão Icónica
+</p>
+
+<img src="Logótipo Turquesa Médio Ícone Olho Segurança_20260706_140103_0000.png"
+alt="Logo dos EYEKONICs"
+class="logo">
+
+<img src="logo.png"
+alt="Logo da ECOSAF"
+class="logo">
+
+
+</header>
+
+<!-- SIGNIFICADO -->
+
+<section>
+
+<h2>Significado do Nome EYEKONICs</h2>
+
+<p>
+O significado do nome EYEKONICs é “Visão Icónica”, símbolo de criar o que ainda não existe.
+O nome procura ir além das fronteiras e mostrar que queremos ver mais do que o mundo vê.
+Queremos criar, inovar e carregar a ideia de que quando pensamos, realizamos.
+</p>
+
+</section>
+
+<!-- EQUIPE -->
+
+<section>
+
+<h2>Apresentação e Funções da Equipe</h2>
+
+<p>
+Nós somos os EYEKONICs de Moçambique, província de Maputo,
+um país localizado na costa leste da África Austral.
+</p>
+
+<br>
+
+<p>
+O grupo EYEKONICs pertence à Escola Comunitária Sagrada Família,
+localizada no distrito de Marracuene, atualmente composto por membros
+do segundo ciclo do ensino secundário.
+</p>
+
+<br>
+
+<p>
+No desenvolvimento do projeto, cada integrante assume responsabilidades fundamentais,
+havendo uma divisão equilibrada entre programação, construção, design e estrutura.
+Além das tarefas técnicas, todos participam da criação de ideias,
+realização de testes e desenvolvimento de soluções.
+</p>
+
+</section>
+
+<!-- MEMBROS -->
+
+<section>
+
+<h2>Apresentação Individual</h2>
+
+<div class="membros">
+
+<div class="card">
+
+<img src="WhatsApp Image 2026-07-07 at 11.29.05 AM.jpeg"
+alt="Amilton Troveja"
+class="imagem">
+
+<h3 class="amilton">
+Amilton Troveja
+</h3>
+
+<p>
+Instrutor dos EYEKONICs.
+Ajuda a monitorar, motivar e fortalecer o grupo,
+procurando sempre impulsionar o projeto.
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="WhatsApp Image 2026-07-07 at 3.47.57 PM.jpeg"
+alt="fotos/Lino General"
+class="imagem">
+
+<h3 class="lino">
+Lino General
+</h3>
+
+<p>
+Responsável pela estrutura e encaixe das peças.
+Procura entender e fazer funcionar cada detalhe do EYEKONICs.
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="WhatsApp Image 2026-07-07 at 3.51.06 PM.jpeg"
+alt="Mary Zandamela"
+class="imagem">
+
+<h3 class="mary">
+Mary Zandamela
+</h3>
+
+<p>
+Responsável pela estrutura e visual do robô.
+Atua na modificação e execução da parte física do projeto.
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="WhatsApp Image 2026-07-07 at 4.19.55 PM.jpeg"
+alt="Wala Chapala"
+class="imagem">
+
+<h3 class="wala">
+Wala Chapala
+</h3>
+
+<p>
+Trabalha no design, arquitetura e visual geral do grupo,
+organizando a identidade visual dos EYEKONICs.
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="WhatsApp Image 2026-07-07 at 4.13.12 PM.jpeg"
+alt="William Cossa"
+class="imagem">
+
+<h3 class="william">
+William Cossa
+</h3>
+
+<p>
+Responsável pela programação.
+Dá vida às ideias e transforma desafios complexos em soluções práticas.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJETO -->
+
+<section>
+
+<h2>Nosso Projeto</h2>
+
+<p>
+Somos os EYEKONICs,
+um grupo que procura associar tecnologia e cultura.
+Uma missão complexa, mas não impossível.
+</p>
+
+<br>
+
+<p>
+A solução proposta consiste num robô interativo programado para contar histórias motivadoras
+sobre a cultura moçambicana em espaços públicos como praças,
+escolas e centros culturais.
+</p>
+
+<img src="CultureBot.jpg"
+alt="Robô cultural EYEKONICs"
+class="robo">
+
+<p>
+O robô adapta o tema da narração conforme o ambiente e o público,
+mantendo sempre o foco na valorização da identidade nacional.
+</p>
+
+</section>
+
+<!-- FUNÇÕES -->
+
+<section>
+
+<h2>O Que Nosso Robô Faz?</h2>
+
+<ul>
+
+<li>
+Apresenta efemérides importantes e acontecimentos históricos relevantes.
+</li>
+
+<li>
+Responde perguntas sobre histórias nacionais e cultura moçambicana.
+</li>
+
+<li>
+Promove uma experiência educativa e interativa para o público.
+</li>
+
+<li>
+Ajuda na preservação e divulgação do património histórico e cultural.
+</li>
+
+</ul>
+
+</section>
+
+<!-- IMPACTO -->
+
+<section>
+
+<h2>Impacto</h2>
+
+<p>
+A implementação do robô cultural terá impacto positivo na sociedade moçambicana,
+contribuindo para a preservação, divulgação e valorização da história e cultura nacional.
+</p>
+
+<br>
+
+<p>
+Ao fornecer informações sobre efemérides,
+heróis nacionais, monumentos e locais históricos,
+o robô permitirá que a tecnologia se torne uma ponte
+entre o passado e o futuro.
+</p>
+
+</section>
+
+<footer>
+
+<p>
+EYEKONICs © 2026 | Cultura + Tecnologia + Visão
+</p>
+
+</footer>
+
+</body>
+</html>
+
